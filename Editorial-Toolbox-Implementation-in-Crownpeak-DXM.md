@@ -10,7 +10,7 @@ Creating a new Editorial Toolbox of pre-built components, for drag and drop expe
 
 6.  In the component's Advanced tab, navigate to the accordion_icon.png you uploaded from the icons.zip file in step 2.
 
-![Accordion Icon](https://github.com/richiehamlyn/editorial-toolbox/blob/5d8a8956ad0b229a1bd87ae3af8680a25bbc63b3/wiki-images/accordion_icon.png)
+<img src="https://github.com/richiehamlyn/editorial-toolbox/blob/5d8a8956ad0b229a1bd87ae3af8680a25bbc63b3/wiki-images/accordion_icon.png"  height="500">
 
 7.  Repeat steps 4 - 6 for the '**Carousel**' component.
 
@@ -58,6 +58,4 @@ In this example, we have used Bootstrap 4 for some of the components (not all). 
 
 Now that you have your Editorial Toolbox implemented inside the CMS, you can navigate to a page that is using a drag & drop-enabled template, switch to **Inline Editing** and open the **Components Panel** and then **Advanced** and you will see your Editorial Toolbox ready to go.
 
-![Screenshot of the Editorial Toolbox](https://github.com/richiehamlyn/editorial-toolbox/blob/5ca13036f11cb5df2988239b69c3480118324940/wiki-images/editorial_toolbox_snapshot.png)
-
-<img src="https://github.com/richiehamlyn/editorial-toolbox/blob/5ca13036f11cb5df2988239b69c3480118324940/wiki-images/editorial_toolbox_snapshot.png" height="100">
+<img src="https://github.com/richiehamlyn/editorial-toolbox/blob/5ca13036f11cb5df2988239b69c3480118324940/wiki-images/editorial_toolbox_snapshot.png" width="100">
