@@ -59,3 +59,5 @@ In this example, we have used Bootstrap 4 for some of the components (not all). 
 Now that you have your Editorial Toolbox implemented inside the CMS, you can navigate to a page that is using a drag & drop-enabled template, switch to **Inline Editing** and open the **Components Panel** and then **Advanced** and you will see your Editorial Toolbox ready to go.
 
 ![Screenshot of the Editorial Toolbox](https://github.com/richiehamlyn/editorial-toolbox/blob/5ca13036f11cb5df2988239b69c3480118324940/wiki-images/editorial_toolbox_snapshot.png)
+
+<img src="https://github.com/richiehamlyn/editorial-toolbox/blob/5ca13036f11cb5df2988239b69c3480118324940/wiki-images/editorial_toolbox_snapshot.png" height="100">
