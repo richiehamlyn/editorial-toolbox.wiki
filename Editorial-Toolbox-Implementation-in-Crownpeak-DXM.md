@@ -8,37 +8,41 @@ Creating a new Editorial Toolbox of pre-built components, for drag and drop expe
 
 ![Accordion Content Preview Tab in Crownpeak DXM](https://github.com/richiehamlyn/editorial-toolbox/blob/31ae6cdee7d12d505d4b816b0e5ed69219e92edf/wiki-images/accordion_preview.png)
 
-6.  Repeat step 4 for the '**Carousel**' component.
+6.  In the component's Advanced tab, navigate to the accordion_icon.png you uploaded from the icons.zip file in step 2.
+
+![Accordion Icon](https://github.com/richiehamlyn/editorial-toolbox/blob/5d8a8956ad0b229a1bd87ae3af8680a25bbc63b3/wiki-images/accordion_icon.png)
+
+7.  Repeat steps 4 - 6 for the '**Carousel**' component.
 
 ![Carousel Component ](https://github.com/richiehamlyn/editorial-toolbox/blob/31ae6cdee7d12d505d4b816b0e5ed69219e92edf/wiki-images/carousel_preview.png)
 
-7.  Repeat step 4 for the '**Header**' component.
+8.  Repeat steps 4-6 for the '**Header**' component.
 
 ![Header component](https://github.com/richiehamlyn/editorial-toolbox/blob/31ae6cdee7d12d505d4b816b0e5ed69219e92edf/wiki-images/header_preview.png)
 
-8.  Repeat step 4 for the '**Hero Image**' component.
+9.  Repeat steps 4-6 for the '**Hero Image**' component.
 
 ![Hero Image component](https://github.com/richiehamlyn/editorial-toolbox/blob/31ae6cdee7d12d505d4b816b0e5ed69219e92edf/wiki-images/hero_image_preview.png)
 
-9.  Repeat step 4 for the '**Parralax Banner**' component.
+10.  Repeat steps 4-6 for the '**Parralax Banner**' component.
 
 ![Parralax component](https://github.com/richiehamlyn/editorial-toolbox/blob/31ae6cdee7d12d505d4b816b0e5ed69219e92edf/wiki-images/parralax_preview.png)
 
-10.  Repeat step 4 for the '**Quotation**' component.
+11.  Repeat steps 4-6 for the '**Quotation**' component.
 
 ![Quotation component](https://github.com/richiehamlyn/editorial-toolbox/blob/31ae6cdee7d12d505d4b816b0e5ed69219e92edf/wiki-images/quote_preview.png)
 
-11.  Repeat step 4 for the '**Vimeo Video**' component.
+12.  Repeat steps 4-6 for the '**Vimeo Video**' component.
 
 ![Vimeo video component](https://github.com/richiehamlyn/editorial-toolbox/blob/31ae6cdee7d12d505d4b816b0e5ed69219e92edf/wiki-images/vimeo_preview.png)
 
-12.  Repeat step 4 for the '**YouTube Video**' component.
+13.  Repeat steps 4-6 for the '**YouTube Video**' component.
 
 ![YouTube Video component](https://github.com/richiehamlyn/editorial-toolbox/blob/31ae6cdee7d12d505d4b816b0e5ed69219e92edf/wiki-images/youtube_preview.png)
 
 Adding CSS for the components, in the CMS: Upload the **bootstrap-iso.css** file to a relevant place within your site (you will need to copy the path of the file for later).  The components will use this Bootstrap CSS that isolates its classes from any other usage of Bootstrap within your site (preventing conflicts).  You will see in some of the components that I have wrapped the HTML elements in a <div class="bootstrap-iso"> element.
 
-In your output.aspx template (Drag & Drop enabled template) - Include the **bootstrap-iso.css** file so your components can read it.  For example:
+In your **output.aspx** template (Drag & Drop enabled template) - Include the **bootstrap-iso.css** file so your components can read it.  For example:
 
 `<!-- Editorial Toolbox references - Start -->`
 
