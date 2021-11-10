@@ -40,12 +40,12 @@ Adding CSS for the components, in the CMS: Upload the **bootstrap-iso.css** file
 
 In your output.aspx template (Drag & Drop enabled template) - Include the **bootstrap-iso.css** file so your components can read it.  For example:
 
-`<!-- Editorial Toolbox references - Start -->`
+<!-- Editorial Toolbox references - Start -->
 `<%= ServicesOutput.RenderCSSLink(“/your_instance/your_assets/your_css/bootstrap-iso.css”) %> `
   `<script src=“https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js”></script>`
   `<script src=“https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js”></script>`
   `<script src=“https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js”></script>`
-`<!-- Editorial Toolbox references - End -->`
+<!-- Editorial Toolbox references - End -->
 
 **Note!** Update the bootstrap-iso.css link above to the path of your uploaded bootstrap-iso.css
 In this example, we have used Bootstrap 4 for some of the components (not all).  If you use a different version you will need to create a new isolated CSS file.
