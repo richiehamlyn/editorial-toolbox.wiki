@@ -22,7 +22,7 @@ Creating a new Editorial Toolbox of pre-built components, for drag and drop expe
 
 9.  Repeat step 4 for the '**Parralax Banner**' component.
 
-https://github.com/richiehamlyn/editorial-toolbox/blob/31ae6cdee7d12d505d4b816b0e5ed69219e92edf/wiki-images/parralax_preview.png
+![Parralax component](https://github.com/richiehamlyn/editorial-toolbox/blob/31ae6cdee7d12d505d4b816b0e5ed69219e92edf/wiki-images/parralax_preview.png)
 
 10.  Repeat step 4 for the '**Quotation**' component.
 
@@ -40,7 +40,16 @@ Adding CSS for the components, in the CMS: Upload the **bootstrap-iso.css** file
 
 In your output.aspx template (Drag & Drop enabled template) - Include the **bootstrap-iso.css** file so your components can read it.  For example:
 
-/Staff Sandboxes/Richard Hamlyn/Surety - July 2021/Corporate Site/_Assets/css/bootstrap-iso.css
-<%= ServicesOutput.RenderCSSLink("/your_instance/your_assets/your_css/bootstrap-iso.css") %> Note, update the CSS path to the file you uploaded in your instance!
+`<!-- Editorial Toolbox references - Start -->`
+`<%= ServicesOutput.RenderCSSLink(“/your_instance/your_assets/your_css/bootstrap-iso.css”) %> `
+  `<script src=“https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js”></script>`
+  `<script src=“https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js”></script>`
+  `<script src=“https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js”></script>`
+`<!-- Editorial Toolbox references - End -->`
+
+**Note!** Update the bootstrap-iso.css link above to the path of your uploaded bootstrap-iso.css
+In this example, we have used Bootstrap 4 for some of the components (not all).  If you use a different version you will need to create a new isolated CSS file.
 
 Now that you have your Editorial Toolbox implemented inside the CMS, you can navigate to a page that is using a drag & drop-enabled template, switch to **Inline Editing** and open the **Components Panel** and then **Advanced** and you will see your Editorial Toolbox ready to go.
+
+![Screenshot of the Editorial Toolbox](https://github.com/richiehamlyn/editorial-toolbox/blob/5ca13036f11cb5df2988239b69c3480118324940/wiki-images/editorial_toolbox_snapshot.png)
